@@ -1,1 +1,8 @@
-git remote add origin https://github.com/shadesofgrxy273-commits/inGray.git
+def greet(name):
+    return f"Halo, {name}!"
+
+def main():
+    print(greet("dunia"))
+
+if __name__ == "__main__":
+    main()
